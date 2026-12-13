@@ -1,0 +1,34 @@
+id,data,cliente_id,tipo,valor,descricao,categoria
+101,2026-01-05,CLI001,credito,4350.00,Salário de janeiro,salario
+102,2026-01-07,CLI002,debito,1280.00,Aluguel de janeiro,moradia
+103,2026-01-11,CLI003,credito,2100.00,Projeto de identidade visual,servico
+104,2026-01-13,CLI001,debito,abc,Pagamento por aproximação,compra
+105,2026-01-16,CLI002,debito,348.75,"Mercado, feira e padaria",compra
+106,2026-01-21,CLI001,debito,92.90,Internet residencial,conta
+107,2026-01-28,CLI003,debito,615.40,Impressão de catálogos,servico
+108,2026-02-03,CLI003,debito,12450.00,Compra de equipamentos,compra
+109,2026-02-05,CLI001,credito,4350.00,Salário de fevereiro,salario
+110,2026-02-08,,credito,16800.00,Transferência recebida,transferencia
+111,2026-02-09,CLI002,debito,1280.00,Aluguel de fevereiro,moradia
+112,2026-02-14,CLI002,credito,2800.00,Recebimento de aluguel,moradia
+113,2026-02-17,CLI001,debito,0.00,Recarga do cartão de ônibus,transporte
+114,2026-02-22,CLI001,debito,235.60,Conta de energia,conta
+115,2026-02-26,CLI003,credito,1850.00,Criação de embalagens,servico
+116,2026-02-29,CLI002,debito,185.90,Revisão da bicicleta,transporte
+117,2026-03-02,CLI003,credito,10000.01,Pagamento de campanha gráfica,servico
+118,2026-03-05,CLI001,credito,4350.00,Salário de março,salario
+119,2026-03-07,CLI002,debito,1280.00,Aluguel de março,moradia
+120,12/03/2026,CLI001,debito,89.90,Mensalidade da academia,saude
+121,2026-03-14,CLI003,debito,3990.00,Impressão de cartazes,servico
+122,2026-03-19,CLI002,pix,420.00,Divisão de despesas,transferencia
+123,2026-03-24,CLI001,debito,546.35,Compras do mês,compra
+124,2026-03-30,CLI002,debito,178.50,Conta de água,conta
+125,2026-04-02,CLI002,credito,10000.00,Resgate de aplicação,resgate
+126,2026-04-06,CLI001,credito,4350.00,Salário de abril,salario
+127,2026-04-07,CLI002,debito,1280.00,Aluguel de abril,moradia
+X28,2026-04-11,CLI003,debito,67.90,Entrega de material,transporte
+129,2026-04-13,CLI002,debito,7420.00,Parcela do veículo,transporte
+130,2026-04-16,CLI001,debito,-75.00,Recarga de celular,conta
+131,2026-04-22,CLI003,debito,875.80,Compra de papel,compra
+132,2026-04-28,CLI001,debito,210.90,Conta de energia,conta
+108,2026-02-03,CLI003,debito,12450.00,Compra de equipamentos,compra
